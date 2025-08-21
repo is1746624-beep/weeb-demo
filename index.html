@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MistryMart - Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body style="background-color: hotpink;">
+
+  <!-- Header -->
+  <header>
+    <div class="logo">MistryMart</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="blog.html">Blog</a>
+      <a href="#" id="cart-btn">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to MistryMart</h1>
+    <p>Your one-stop shop for daily needs</p>
+  </section>
+
+  <!-- Product Grid -->
+  <section class="products">
+    <h2>Our Products</h2>
+    <div class="product-grid">
+      <!-- Products will go here -->
+    </div>
+  </section>
+
+  <!-- Feedback Form -->
+  <section class="feedback">
+    <h2>Give Us Feedback</h2>
+    <form id="feedback-form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Feedback" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+    <p id="feedback-msg"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 MistryMart. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
